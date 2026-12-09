@@ -1,5 +1,7 @@
 # Dimension-four homogeneous dependence in Lean
 
+[![Paperlane Lean: builds](https://pragyaangaur.dev/Paperlane/lean/wangjie212/homogeneous-nilpotent-Jacobian-maps-in-dimension-four.svg)](https://pragyaangaur.dev/Paperlane/lean/wangjie212/homogeneous-nilpotent-Jacobian-maps-in-dimension-four.html)
+
 This project formalizes Jie Wang and Dan Yan’s *Linear dependence and tameness for homogeneous nilpotent-Jacobian maps in dimension four*. Import `DimensionFourDependence` to use the results.
 
 ## Main results
